@@ -1,0 +1,17 @@
+Instance ID
+
+i-070d38e467d277e51 (My_server)
+Open an SSH client.
+
+Locate your private key file. The key used to launch this instance is Madhav-KeyPair.pem
+
+Run this command, if necessary, to ensure your key is not publicly viewable.
+chmod 400 "Madhav-KeyPair.pem"
+
+Connect to your instance using its Public DNS:
+ec2-44-203-207-205.compute-1.amazonaws.com
+
+Example:
+
+ssh -i "Madhav-KeyPair.pem" ec2-user@ec2-44-203-207-205.compute-1.amazonaws.com
+Note: In most cases, the guessed username is correct. However, read your AMI usage instructions to check if the AMI owner has changed the default AMI username.
